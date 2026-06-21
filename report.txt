@@ -1,0 +1,6 @@
+LOG ANALYSIS REPORT
+-------------------
+Total Logs: 7
+INFO Logs: 2
+WARNING Logs: 1
+ERROR Logs: 4
